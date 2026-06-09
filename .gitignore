@@ -1,0 +1,14 @@
+node_modules/
+dist/
+
+# Segredos e dados sensíveis — NUNCA vão pro Git
+.env
+*.env
+credenciais-google.json
+*credenciais*.json
+*service-account*.json
+
+# Dados de clientes (privados)
+leads.txt
+visitas.txt
+captacoes.txt

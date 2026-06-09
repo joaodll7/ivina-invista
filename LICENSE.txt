@@ -1,0 +1,19 @@
+CÓDIGO PROPRIETÁRIO E CONFIDENCIAL
+===================================
+
+Copyright (c) 2026 Invista Imóveis. Todos os direitos reservados.
+
+Este software (a assistente "Ívina" e todo o seu código-fonte) é
+PROPRIEDADE PRIVADA e CONFIDENCIAL da Invista Imóveis.
+
+É PROIBIDO, sem autorização expressa e por escrito do proprietário:
+- Copiar, reproduzir ou distribuir o código, no todo ou em parte;
+- Modificar, adaptar ou criar trabalhos derivados;
+- Compartilhar, publicar ou disponibilizar a terceiros;
+- Usar para qualquer finalidade fora da Invista Imóveis.
+
+O acesso a este código é restrito às pessoas expressamente autorizadas
+pelo proprietário. Qualquer uso não autorizado configura violação de
+direitos autorais e poderá ser responsabilizado nos termos da lei.
+
+Contato do proprietário: Invista Imóveis.
